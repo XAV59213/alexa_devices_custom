@@ -30,3 +30,7 @@ Custom integration for Alexa Devices as a clone of the built-in `alexa_devices` 
 ## Notes
 
 This is a custom clone. All credits to the original authors.
+
+## 🌐 More content
+
+Guides, product reviews and Home Assistant news on my showcase site (in French): [Forum Domotique – XAV59213's showcase](https://xav59213.github.io/forumdomotique/)
